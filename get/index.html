@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Get SogoApp — Chat, Go Live & Earn</title>
+<title data-i18n="get.title">Get SogoApp</title>
 <meta name="description" content="Download SogoApp free on Android and iPhone. Chat, calls, LIVE streaming, live classes and gifts in one app.">
 <meta property="og:title" content="Get SogoApp">
 <meta property="og:description" content="Chat, calls, LIVE, training and gifts — one free app.">
@@ -18,15 +18,21 @@
   a.store { display:block; margin:12px 0; padding:16px; border-radius:14px; background:var(--btn);
             color:var(--fg); text-decoration:none; font-weight:600; font-size:17px; border:1px solid #33334a; }
   small { color:var(--mut); }
+  html[lang="ar"] body, html[lang="ur"] body { font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"Noto Naskh Arabic",Tahoma,sans-serif; }
+  .lang { margin-top:28px; }
+  .lang select { background:transparent; color:var(--mut); border:1px solid #33334a; border-radius:10px; padding:6px 10px; font-size:13px; }
+  .lang option { background:var(--bg); color:var(--fg); }
 </style>
+<script src="/assets/i18n.js"></script>
 </head>
 <body>
 <main>
   <h1>SogoApp</h1>
-  <p>Chat, calls, LIVE streaming, live classes and gifts — one free app.</p>
-  <a class="store" id="play" href="https://play.google.com/store/apps/details?id=com.org.sogo">Get it on Google Play</a>
-  <a class="store" id="ios" href="https://apps.apple.com/app/id6760476602">Download on the App Store</a>
-  <small id="msg">Opening your app store…</small>
+  <p data-i18n="get.tagline">Make AI videos and movies, chat privately, go live. Free.</p>
+  <a class="store" id="play" href="https://play.google.com/store/apps/details?id=com.org.sogo" data-i18n="get.getGP">Get it on Google Play</a>
+  <a class="store" id="ios" href="https://apps.apple.com/app/id6760476602" data-i18n="get.dlAS">Download on the App Store</a>
+  <small id="msg" data-i18n="get.opening">Opening your app store…</small>
+  <div class="lang"><select data-i18n-switch aria-label="Language"><option value="en">English</option></select></div>
 </main>
 <script>
 (function () {
@@ -44,7 +50,11 @@
   var ua = navigator.userAgent || "";
   var target = /android/i.test(ua) ? play : (/iphone|ipad|ipod/i.test(ua) ? ios : null);
   if (target) { setTimeout(function () { location.replace(target); }, 250); }
-  else { document.getElementById("msg").textContent = "Choose your store above."; }
+  else {
+    var m = document.getElementById("msg");
+    m.setAttribute("data-i18n", "get.choose"); m.__en = "Choose your store."; m.textContent = m.__en;
+    if (window.SogoI18n) SogoI18n.refresh();
+  }
 })();
 </script>
 </body>

@@ -3,12 +3,12 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>SogoApp — Chat, Go Live &amp; Earn</title>
-<meta name="description" content="SogoApp by Sogoapp LLC: messaging, voice and video calls, group chats, status, live streaming and a coin wallet. Free on iOS and Android.">
+<title data-i18n="meta.title">SogoApp — AI videos, private chat &amp; live</title>
+<meta name="description" data-i18n-attr="content:meta.desc" content="Make AI videos and short movies, chat privately, call and go live. Free on iPhone and Android.">
 <meta name="theme-color" content="#000000">
 <link rel="icon" href="assets/icon.png"><link rel="apple-touch-icon" href="assets/icon.png">
-<meta property="og:title" content="SogoApp — Chat, Go Live &amp; Earn">
-<meta property="og:description" content="Messaging, calls, group chats, status, live streaming and a coin wallet — in one app.">
+<meta property="og:title" content="SogoApp — AI videos, private chat &amp; live">
+<meta property="og:description" content="Make AI videos and short movies, chat privately, call and go live — in one free app.">
 <meta property="og:type" content="website"><meta property="og:url" content="https://app.sogoapps.com">
 <meta property="og:image" content="https://app.sogoapps.com/assets/shots/chat.jpg">
 <meta name="twitter:card" content="summary_large_image">
@@ -16,6 +16,7 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="assets/style.css">
+<script src="assets/i18n.js"></script>
 </head>
 <body>
 <div class="room"></div>
@@ -24,10 +25,11 @@
   <div class="wrap nav-in">
     <a class="brand" href="index.html" aria-label="SogoApp"><img src="assets/wordmark.png" alt="SogoApp"></a>
     <nav class="nav-links">
-      <a href="#features">Features</a><a href="#coins">Coins</a><a href="#earn">Earning</a>
-      <a href="#privacy">Privacy</a><a href="#business">Business</a><a href="faq/">FAQ</a><a href="support">Support</a>
+      <a href="#features" data-i18n="nav.features">Features</a><a href="#coins" data-i18n="nav.coins">Coins</a><a href="#earn" data-i18n="nav.earn">Earning</a>
+      <a href="#privacy" data-i18n="nav.privacy">Privacy</a><a href="#business" data-i18n="nav.business">Business</a><a href="faq/" data-i18n="nav.faq">FAQ</a><a href="support" data-i18n="nav.support">Support</a>
     </nav>
-    <a class="btn btn-p" href="#get">Get the app</a>
+    <label class="lang-sw"><span class="sr" data-i18n="lang.label">Language</span><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 2a10 10 0 1 0 0 20 10 10 0 0 0 0-20Zm6.9 6h-2.9a15.7 15.7 0 0 0-1.4-3.6A8 8 0 0 1 18.9 8ZM12 4c.8 1.2 1.5 2.5 1.9 4h-3.8c.4-1.5 1.1-2.8 1.9-4ZM4.3 14a8.2 8.2 0 0 1 0-4h3.4a16.5 16.5 0 0 0 0 4H4.3Zm.8 2h2.9c.3 1.3.8 2.5 1.4 3.6A8 8 0 0 1 5.1 16ZM8 8H5.1a8 8 0 0 1 4.3-3.6C8.8 5.5 8.3 6.7 8 8Zm4 12c-.8-1.2-1.5-2.5-1.9-4h3.8c-.4 1.5-1.1 2.8-1.9 4Zm2.3-6H9.7a14.7 14.7 0 0 1 0-4h4.6a14.7 14.7 0 0 1 0 4Zm.3 5.6c.6-1.1 1.1-2.3 1.4-3.6h2.9a8 8 0 0 1-4.3 3.6Zm1.7-5.6a16.5 16.5 0 0 0 0-4h3.4a8.2 8.2 0 0 1 0 4h-3.4Z"/></svg><select data-i18n-switch aria-label="Language"><option value="en">English</option></select></label>
+    <a class="btn btn-p nav-get" href="#get" data-i18n="nav.get">Get the app</a>
   </div>
 </header>
 
@@ -35,21 +37,20 @@
   <div class="wrap hero-in">
     <div class="rv">
       <p class="lbl">Sogoapp LLC · iOS &amp; Android</p>
-      <h1 class="h1">Chat, go <span class="a">live</span><br>&amp; <span class="b">earn</span>.</h1>
-      <p class="p">Messaging, voice and video calls, group chats, status updates and live
-        streaming — with a coin wallet built in, so the people you watch can be paid for it.</p>
+      <h1 class="h1" data-i18n="hero.h1">Make <span class="a">AI videos</span>,<br>chat &amp; go <span class="b">live</span>.</h1>
+      <p class="p" data-i18n="hero.p">Turn an idea or a photo into an AI video or a short movie and share it. Chat, call and go live — with screenshot protection you control.</p>
       <div class="cta">
         <a class="btn btn-p" href="https://play.google.com/store/apps/details?id=com.org.sogo" target="_blank" rel="noopener">
           <svg viewBox="0 0 24 24" fill="currentColor"><path d="M3.6 2.3 13.9 12 3.6 21.7A2 2 0 0 1 3 20.3V3.7a2 2 0 0 1 .6-1.4Zm11.8 8.3L5.6 1.4l10.1 5.8 2.2 2.1-2.5 1.3Zm2.5 2.8-2.2 2.1L5.6 22.6l9.8-9.2 2.5 1.3Zm2.4-2.1c1 .6 1 1.8 0 2.4l-2 1.1-2.5-2.3 2.5-2.3 2 1.1Z"/></svg>
-          <span class="st"><small>Get it on</small>Google Play</span></a>
+          <span class="st"><small data-i18n="store.gpSmall">Get it on</small>Google Play</span></a>
         <a class="btn btn-g" href="https://apps.apple.com/app/id6760476602" target="_blank" rel="noopener">
           <svg viewBox="0 0 24 24" fill="currentColor"><path d="M16.4 12.7c0-2.3 1.9-3.4 2-3.5-1.1-1.6-2.8-1.8-3.4-1.8-1.4-.2-2.8.9-3.5.9-.7 0-1.8-.8-3-.8-1.5 0-2.9.9-3.7 2.3-1.6 2.7-.4 6.8 1.1 9 .8 1.1 1.7 2.3 2.9 2.2 1.2 0 1.6-.7 3-.7s1.8.7 3 .7c1.3 0 2.1-1.1 2.8-2.2.9-1.2 1.3-2.5 1.3-2.5s-2.5-1-2.5-3.6ZM14.2 5.3c.6-.8 1-1.9.9-3-.9 0-2.1.6-2.7 1.4-.6.7-1.1 1.8-1 2.9 1 .1 2.1-.5 2.8-1.3Z"/></svg>
-          <span class="st"><small>Download on the</small>App Store</span></a>
+          <span class="st"><small data-i18n="store.asSmall">Download on the</small>App Store</span></a>
       </div>
       <div class="stats">
-        <div class="stat"><b>Free</b><span>to download</span></div>
-        <div class="stat"><b>80%</b><span>to the creator</span></div>
-        <div class="stat"><b>No ads</b><span>inside chats</span></div>
+        <div class="stat"><b data-i18n="stat.freeB">Free</b><span data-i18n="stat.freeS">to download</span></div>
+        <div class="stat"><b data-i18n="stat.aiB">AI</b><span data-i18n="stat.aiS">videos &amp; movies</span></div>
+        <div class="stat"><b data-i18n="stat.adsB">No ads</b><span data-i18n="stat.adsS">inside chats</span></div>
       </div>
     </div>
     <div class="art rv"><div class="phone"><img src="assets/shots/chat.jpg" width="436" height="900" alt="A SogoApp chat" fetchpriority="high"></div></div>
@@ -58,35 +59,42 @@
 
 <section class="sec" id="features">
   <div class="wrap">
-    <div class="sec-head rv"><p class="lbl">What you get</p>
-      <h2 class="h2">Everything in one app.</h2>
-      <p class="p">Talk, call, post, broadcast — without switching between four different apps.</p></div>
+    <div class="sec-head rv"><p class="lbl" data-i18n="feat.lbl">What you get</p>
+      <h2 class="h2" data-i18n="feat.h2">Everything in one app.</h2>
+      <p class="p" data-i18n="feat.p">Create, talk, call, post and broadcast — without switching between apps.</p></div>
+
+    <div class="row flip rv" data-c="gold">
+      <div class="txt"><h3 class="h3" data-i18n="ai.h3">AI videos and short movies</h3>
+        <p class="p" data-i18n="ai.p">Type an idea or pick a photo and get a video in minutes. In Movie mode you create your own characters and write a story — AI writes the script and makes a short movie.</p>
+        <ul class="ticks"><li><i></i><span data-i18n="ai.t1">From an idea or a photo to an AI video</span></li><li><i></i><span data-i18n="ai.t2">Movie mode: your characters, a script with dialogue</span></li><li><i></i><span data-i18n="ai.t3">Pay with coins, only for what you make — no subscription</span></li></ul></div>
+      <div class="art"><div class="phone" data-tint="gold"><img src="assets/shots/ai/en.jpg" data-i18n-src="assets/shots/ai/{lang}.jpg" data-i18n-attr="alt:ai.alt" width="436" height="947" alt="An AI video made in SogoApp" loading="lazy"></div></div>
+    </div>
 
     <div class="row rv" data-c="green">
-      <div class="txt"><h3 class="h3">Messaging that keeps up</h3>
-        <p class="p">Fast one-to-one and group chat with receipts you can trust, replies, media and voice notes.</p>
-        <ul class="ticks"><li><i></i>Delivery and read receipts</li><li><i></i>View-once photos and videos</li><li><i></i>Voice notes, documents, location and contacts</li></ul></div>
+      <div class="txt"><h3 class="h3" data-i18n="msg.h3">Messaging that keeps up</h3>
+        <p class="p" data-i18n="msg.p">Fast one-to-one and group chat with receipts you can trust, replies, media and voice notes.</p>
+        <ul class="ticks"><li><i></i><span data-i18n="msg.t1">Delivery and read receipts</span></li><li><i></i><span data-i18n="msg.t2">View-once photos and videos</span></li><li><i></i><span data-i18n="msg.t3">Voice notes, documents, location and contacts</span></li></ul></div>
       <div class="art"><div class="phone"><img src="assets/shots/chat.jpg" width="436" height="900" alt="SogoApp chat" loading="lazy"></div></div>
     </div>
 
     <div class="row flip rv" data-c="blue">
-      <div class="txt"><h3 class="h3">Groups for every circle</h3>
-        <p class="p">Family, work, the football chat. Filter by unread, favourites, groups or archived, and search everything at once.</p>
-        <ul class="ticks"><li><i></i>Unread, favourites, groups, archived</li><li><i></i>Group voice and video calls</li><li><i></i>Search across every conversation</li></ul></div>
+      <div class="txt"><h3 class="h3" data-i18n="grp.h3">Groups for every circle</h3>
+        <p class="p" data-i18n="grp.p">Family, work, the football chat. Filter by unread, favourites, groups or archived, and search everything at once.</p>
+        <ul class="ticks"><li><i></i><span data-i18n="grp.t1">Unread, favourites, groups, archived</span></li><li><i></i><span data-i18n="grp.t2">Group voice and video calls</span></li><li><i></i><span data-i18n="grp.t3">Search across every conversation</span></li></ul></div>
       <div class="art"><div class="phone" data-tint="blue"><img src="assets/shots/Group-chat.jpg" width="436" height="900" alt="SogoApp group chats" loading="lazy"></div></div>
     </div>
 
     <div class="row rv" data-c="green">
-      <div class="txt"><h3 class="h3">Calls nobody can record</h3>
-        <p class="p">Turn on capture protection and the other side cannot screenshot or screen-record the call. One tap, and it holds for the whole call.</p>
-        <ul class="ticks"><li><i></i>Screenshot and screen-recording blocking</li><li><i></i>Warns you if a camera is pointed at the screen</li><li><i></i>Multi-region call servers</li></ul></div>
+      <div class="txt"><h3 class="h3" data-i18n="call.h3">Calls protected from screen capture</h3>
+        <p class="p" data-i18n="call.p">Turn on protection and the other side can't screenshot or screen-record the call. One tap, and it holds for the whole call.</p>
+        <ul class="ticks"><li><i></i><span data-i18n="call.t1">Screenshot and screen-recording blocking</span></li><li><i></i><span data-i18n="call.t2">Can warn you if another phone's camera is filming your screen</span></li><li><i></i><span data-i18n="call.t3">Multi-region call servers</span></li></ul></div>
       <div class="art"><div class="phone"><img src="assets/shots/video-call.jpg" width="436" height="900" alt="SogoApp video call with capture protection" loading="lazy"></div></div>
     </div>
 
     <div class="row flip rv" data-c="red">
-      <div class="txt"><h3 class="h3">Go live in a tap</h3>
-        <p class="p">Start a stream, bring co-hosts on screen, and let viewers comment and send gifts while you broadcast.</p>
-        <ul class="ticks"><li><i></i>Live viewer count and comments</li><li><i></i>Gifts from your audience</li><li><i></i>Invite co-hosts into the stream</li></ul></div>
+      <div class="txt"><h3 class="h3" data-i18n="live.h3">Go live in a tap</h3>
+        <p class="p" data-i18n="live.p">Start a stream, bring co-hosts on screen, and let viewers comment and send gifts while you broadcast.</p>
+        <ul class="ticks"><li><i></i><span data-i18n="live.t1">Live viewer count and comments</span></li><li><i></i><span data-i18n="live.t2">Gifts from your audience</span></li><li><i></i><span data-i18n="live.t3">Invite co-hosts into the stream</span></li></ul></div>
       <div class="art"><div class="phone" data-tint="red"><img src="assets/shots/Live.jpg" width="436" height="900" alt="A SogoApp live stream" loading="lazy"></div></div>
     </div>
   </div>
@@ -96,27 +104,21 @@
         description of goods and services and for pricing to be visible. ── -->
 <section class="sec" id="coins">
   <div class="wrap">
-    <div class="sec-head rv"><p class="lbl">What we sell</p>
-      <h2 class="h2">Coins.</h2>
-      <p class="p">Coins are the in-app currency. You buy them inside the app and spend them on
-        gifts for creators you like, or on boosting your own status so more people see it.
-        Every purchase is handled by the App&nbsp;Store or Google&nbsp;Play — we never take your
-        card details.</p></div>
+    <div class="sec-head rv"><p class="lbl" data-i18n="coins.lbl">What we sell</p>
+      <h2 class="h2" data-i18n="coins.h2">Coins.</h2>
+      <p class="p" data-i18n="coins.p">Coins are the in-app currency. You buy them inside the app and spend them on AI videos and movies, on gifts for creators you like, or on boosting your own status. Every purchase is handled by the App&nbsp;Store or Google&nbsp;Play — we never take your card details.</p></div>
 
     <div class="packs rv">
-      <div class="pack"><b>70</b><div class="bonus">+21 bonus</div><div class="price">$0.99</div></div>
-      <div class="pack"><b>350</b><div class="bonus">+105 bonus</div><div class="price">$4.99</div></div>
-      <div class="pack"><b>700</b><div class="bonus">+210 bonus</div><div class="price">$9.99</div></div>
-      <div class="pack"><b>1,400</b><div class="bonus">+420 bonus</div><div class="price">$19.99</div></div>
-      <div class="pack"><b>3,500</b><div class="bonus">+1,050 bonus</div><div class="price">$49.99</div></div>
-      <div class="pack"><b>7,000</b><div class="bonus">+2,100 bonus</div><div class="price">$99.99</div></div>
-      <div class="pack"><b>17,500</b><div class="bonus">+5,250 bonus</div><div class="price">$249.99</div></div>
-      <div class="pack"><b>Boost</b><div class="bonus">from 752 coins</div><div class="price">24&nbsp;hours</div></div>
+      <div class="pack"><b>70</b><div class="bonus">+21 <span data-i18n="coins.bonus">bonus</span></div><div class="price">$0.99</div></div>
+      <div class="pack"><b>350</b><div class="bonus">+105 <span data-i18n="coins.bonus">bonus</span></div><div class="price">$4.99</div></div>
+      <div class="pack"><b>700</b><div class="bonus">+210 <span data-i18n="coins.bonus">bonus</span></div><div class="price">$9.99</div></div>
+      <div class="pack"><b>1,400</b><div class="bonus">+420 <span data-i18n="coins.bonus">bonus</span></div><div class="price">$19.99</div></div>
+      <div class="pack"><b>3,500</b><div class="bonus">+1,050 <span data-i18n="coins.bonus">bonus</span></div><div class="price">$49.99</div></div>
+      <div class="pack"><b>7,000</b><div class="bonus">+2,100 <span data-i18n="coins.bonus">bonus</span></div><div class="price">$99.99</div></div>
+      <div class="pack"><b>17,500</b><div class="bonus">+5,250 <span data-i18n="coins.bonus">bonus</span></div><div class="price">$249.99</div></div>
+      <div class="pack"><b data-i18n="coins.boost">Boost</b><div class="bonus" data-i18n="coins.from">from 752 coins</div><div class="price" data-i18n="coins.hours">24&nbsp;hours</div></div>
     </div>
-    <p class="fineprint rv">Prices are in US dollars and may differ by country and store. Coins are a
-      digital item for use inside SogoApp — they have no cash value, cannot be transferred between
-      accounts and are non-refundable once spent. Purchases are made through Apple or Google, so any
-      refund request is handled under their policies; see <a href="terms-of-service">Terms of Service</a>.</p>
+    <p class="fineprint rv" data-i18n="coins.fine">Prices are in US dollars and may differ by country and store. Coins are a digital item for use inside SogoApp — they have no cash value, cannot be transferred between accounts and are non-refundable once spent. Purchases are made through Apple or Google, so any refund request is handled under their policies; see <a href="terms-of-service">Terms of Service</a>.</p>
   </div>
 </section>
 
@@ -124,20 +126,17 @@
 <section class="sec" id="earn">
   <div class="wrap">
     <div class="row rv" data-c="gold">
-      <div class="txt"><p class="lbl">Earning</p>
-        <h2 class="h2">One wallet, start to finish.</h2>
-        <p class="p">Gifts you receive during a live stream become diamonds in your wallet. Once you
-          pass the minimum, you request a withdrawal and we pay it to your bank account.
-          <strong style="color:var(--tx)">Creators receive 80%; SogoApp keeps 20%.</strong></p>
-        <ul class="ticks"><li><i></i>Coins in, diamonds out, one ledger</li><li><i></i>A minimum applies before you can withdraw</li><li><i></i>Paid to a local bank account in supported countries</li></ul></div>
+      <div class="txt"><p class="lbl" data-i18n="earn.lbl">Earning</p>
+        <h2 class="h2" data-i18n="earn.h2">One wallet, start to finish.</h2>
+        <p class="p" data-i18n="earn.p">Gifts you receive during a live stream become diamonds in your wallet. Once you pass the minimum, you can request a withdrawal to your bank account. <strong class="hi">Creators receive 80%; SogoApp keeps 20%.</strong></p>
+        <ul class="ticks"><li><i></i><span data-i18n="earn.t1">Coins in, diamonds out, one ledger</span></li><li><i></i><span data-i18n="earn.t2">A minimum applies before you can withdraw</span></li><li><i></i><span data-i18n="earn.t3">Paid to a local bank account in supported countries</span></li></ul></div>
       <div class="art"><div class="phone" data-tint="gold"><img src="assets/shots/Wallet.jpg" width="436" height="900" alt="SogoApp wallet" loading="lazy"></div></div>
     </div>
 
     <div class="row flip rv" data-c="gold">
-      <div class="txt"><h3 class="h3">Or spend coins on reach</h3>
-        <p class="p">Put coins behind a status and it runs for 24 hours beyond your own contacts.
-          You set the budget and choose who can see it.</p>
-        <ul class="ticks"><li><i></i>You choose the budget — more coins, more reach</li><li><i></i>Everyone, or an audience you pick</li><li><i></i>Shown only to people 18 and older</li></ul></div>
+      <div class="txt"><h3 class="h3" data-i18n="boost.h3">Or spend coins on reach</h3>
+        <p class="p" data-i18n="boost.p">Put coins behind a status and it runs for 24 hours beyond your own contacts. You set the budget and choose who can see it.</p>
+        <ul class="ticks"><li><i></i><span data-i18n="boost.t1">You choose the budget — more coins, more reach</span></li><li><i></i><span data-i18n="boost.t2">Everyone, or an audience you pick</span></li><li><i></i><span data-i18n="boost.t3">Shown only to people 18 and older</span></li></ul></div>
       <div class="art"><div class="phone" data-tint="gold"><img src="assets/shots/status-boost.jpg" width="436" height="900" alt="SogoApp status boost" loading="lazy"></div></div>
     </div>
   </div>
@@ -146,21 +145,16 @@
 <!-- ── Privacy — states what is true, and what is not. ─────────────────── -->
 <section class="sec" id="privacy">
   <div class="wrap">
-    <div class="sec-head rv"><p class="lbl">Privacy</p>
-      <h2 class="h2">Straight answers.</h2>
-      <p class="p">We would rather tell you exactly what is protected than use a word that sounds
-        better than the truth.</p></div>
+    <div class="sec-head rv"><p class="lbl" data-i18n="priv.lbl">Privacy</p>
+      <h2 class="h2" data-i18n="priv.h2">Straight answers.</h2>
+      <p class="p" data-i18n="priv.p">We would rather tell you exactly what is protected than use a word that sounds better than the truth.</p></div>
     <div class="cards c2 rv">
-      <div class="card"><h3 class="h3">Encrypted in transit</h3><p>Messages and calls are encrypted while they travel between your device and our servers — TLS for data, DTLS-SRTP for call media.</p></div>
-      <div class="card"><h3 class="h3">Staff can't read your chats</h3><p>Our admin tools return message metadata only, never contents. A message can be read only after someone reports it, and every such access is recorded.</p></div>
-      <div class="card"><h3 class="h3">History stays on your device</h3><p>Your chat history lives in the app on your phone. Delete the app or your account and it goes with it.</p></div>
-      <div class="card"><h3 class="h3">No ads in your chats</h3><p>Conversations are not an advertising surface. Promoted posts appear only in the status feed, and they are labelled.</p></div>
+      <div class="card"><h3 class="h3" data-i18n="priv.c1h">Encrypted in transit</h3><p data-i18n="priv.c1p">Messages and calls are encrypted while they travel between your device and our servers — TLS for data, DTLS-SRTP for call media.</p></div>
+      <div class="card"><h3 class="h3" data-i18n="priv.c2h">Staff can't read your chats</h3><p data-i18n="priv.c2p">Our admin tools return message metadata only, never contents. A message can be read only after someone reports it, and every such access is recorded.</p></div>
+      <div class="card"><h3 class="h3" data-i18n="priv.c3h">History stays on your device</h3><p data-i18n="priv.c3p">Your chat history lives in the app on your phone. Delete the app or your account and it goes with it.</p></div>
+      <div class="card"><h3 class="h3" data-i18n="priv.c4h">No ads in your chats</h3><p data-i18n="priv.c4p">Conversations are not an advertising surface. Promoted posts appear only in the status feed, and they are labelled.</p></div>
     </div>
-    <div class="note rv"><p><strong>What we don't claim.</strong> SogoApp is <strong>not end-to-end encrypted</strong>.
-      Messages are encrypted in transit and stored on our servers, and a lawful request can compel
-      disclosure. The person you are talking to can still screenshot what you send unless you use
-      view-once media or turn on capture protection. The full detail is in the app under
-      <strong>Settings → Encryption</strong>.</p></div>
+    <div class="note rv"><p data-i18n="priv.note"><strong>What we don't claim.</strong> SogoApp is <strong>not end-to-end encrypted</strong>. Messages are encrypted in transit and stored on our servers, and a lawful request can compel disclosure. The person you are talking to can still screenshot what you send unless you use view-once media or turn on capture protection. The full detail is in the app under <strong>Settings → Encryption</strong>.</p></div>
   </div>
 </section>
 
@@ -169,9 +163,10 @@
         how creators are paid, and a working contact route. ── -->
 <section class="sec" id="business">
   <div class="wrap">
-    <div class="sec-head rv"><p class="lbl">Business information</p>
-      <h2 class="h2">Who we are and how this works.</h2></div>
-    <div class="biz rv">
+    <div class="sec-head rv"><p class="lbl" data-i18n="biz.lbl">Business information</p>
+      <h2 class="h2" data-i18n="biz.h2">Who we are and how this works.</h2>
+      <p class="p i18n-only" hidden data-i18n="biz.en">These business and legal details are shown in English.</p></div>
+    <div class="biz rv" lang="en" dir="ltr">
       <dl>
         <dt>Legal entity</dt>
         <dd><strong>Sogoapp LLC</strong>, a limited liability company registered in the United States.
@@ -209,15 +204,15 @@
 <section class="band" id="get">
   <div class="wrap rv">
     <img class="ic" src="assets/icon.png" alt="" width="68" height="68">
-    <h2 class="h2">Get SogoApp.</h2>
-    <p class="p">Free on iPhone and Android.</p>
+    <h2 class="h2" data-i18n="band.h2">Get SogoApp.</h2>
+    <p class="p" data-i18n="band.p">Free on iPhone and Android.</p>
     <div class="cta">
       <a class="btn btn-p" href="https://play.google.com/store/apps/details?id=com.org.sogo" target="_blank" rel="noopener">
         <svg viewBox="0 0 24 24" fill="currentColor"><path d="M3.6 2.3 13.9 12 3.6 21.7A2 2 0 0 1 3 20.3V3.7a2 2 0 0 1 .6-1.4Zm11.8 8.3L5.6 1.4l10.1 5.8 2.2 2.1-2.5 1.3Zm2.5 2.8-2.2 2.1L5.6 22.6l9.8-9.2 2.5 1.3Zm2.4-2.1c1 .6 1 1.8 0 2.4l-2 1.1-2.5-2.3 2.5-2.3 2 1.1Z"/></svg>
-        <span class="st"><small>Get it on</small>Google Play</span></a>
+        <span class="st"><small data-i18n="store.gpSmall">Get it on</small>Google Play</span></a>
       <a class="btn btn-g" href="https://apps.apple.com/app/id6760476602" target="_blank" rel="noopener">
         <svg viewBox="0 0 24 24" fill="currentColor"><path d="M16.4 12.7c0-2.3 1.9-3.4 2-3.5-1.1-1.6-2.8-1.8-3.4-1.8-1.4-.2-2.8.9-3.5.9-.7 0-1.8-.8-3-.8-1.5 0-2.9.9-3.7 2.3-1.6 2.7-.4 6.8 1.1 9 .8 1.1 1.7 2.3 2.9 2.2 1.2 0 1.6-.7 3-.7s1.8.7 3 .7c1.3 0 2.1-1.1 2.8-2.2.9-1.2 1.3-2.5 1.3-2.5s-2.5-1-2.5-3.6ZM14.2 5.3c.6-.8 1-1.9.9-3-.9 0-2.1.6-2.7 1.4-.6.7-1.1 1.8-1 2.9 1 .1 2.1-.5 2.8-1.3Z"/></svg>
-        <span class="st"><small>Download on the</small>App Store</span></a>
+        <span class="st"><small data-i18n="store.asSmall">Download on the</small>App Store</span></a>
     </div>
   </div>
 </section>
@@ -226,14 +221,15 @@
   <div class="wrap">
     <div class="foot-in">
       <a class="brand" href="index.html"><img src="assets/wordmark.png" alt="SogoApp">
-        <p>Messaging, calls, live streaming and a coin wallet. By Sogoapp LLC, United States.</p></a>
-      <div class="fc"><strong>Product</strong><a href="#features">Features</a><a href="#coins">Coins</a><a href="#earn">Earning</a></div>
-      <div class="fc"><strong>Legal</strong><a href="privacy-policy">Privacy Policy</a><a href="terms-of-service">Terms of Service</a></div>
-      <div class="fc"><strong>Help</strong><a href="faq/">FAQ</a><a href="support">Support</a><a href="delete-account">Delete account</a><a href="mailto:support@sogoappusa.com">Email us</a></div>
+        <p data-i18n="foot.p">AI videos, messaging, calls, live streaming and a coin wallet. By Sogoapp LLC, United States.</p></a>
+      <div class="fc"><strong data-i18n="foot.product">Product</strong><a href="#features" data-i18n="nav.features">Features</a><a href="#coins" data-i18n="nav.coins">Coins</a><a href="#earn" data-i18n="nav.earn">Earning</a></div>
+      <div class="fc"><strong data-i18n="foot.legal">Legal</strong><a href="privacy-policy" data-i18n="foot.pp">Privacy Policy</a><a href="terms-of-service" data-i18n="foot.tos">Terms of Service</a></div>
+      <div class="fc"><strong data-i18n="foot.help">Help</strong><a href="faq/" data-i18n="nav.faq">FAQ</a><a href="support" data-i18n="nav.support">Support</a><a href="delete-account" data-i18n="foot.delete">Delete account</a><a href="mailto:support@sogoappusa.com" data-i18n="foot.email">Email us</a>
+        <label class="lang-sw lang-foot"><span class="sr" data-i18n="lang.label">Language</span><select data-i18n-switch aria-label="Language"><option value="en">English</option></select></label></div>
     </div>
     <div class="legal">
-      <span>© <span id="yr">2026</span> Sogoapp LLC. All rights reserved.</span>
-      <span>Apple and App Store are trademarks of Apple Inc. Google Play is a trademark of Google LLC.</span>
+      <span>© <span id="yr">2026</span> Sogoapp LLC. <span data-i18n="foot.rights">All rights reserved.</span></span>
+      <span lang="en" dir="ltr">Apple and App Store are trademarks of Apple Inc. Google Play is a trademark of Google LLC.</span>
     </div>
   </div>
 </footer>
